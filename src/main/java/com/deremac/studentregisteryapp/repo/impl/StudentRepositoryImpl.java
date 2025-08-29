@@ -1,4 +1,10 @@
-package com.deremac.studentregisteryapp.repo;
+package com.deremac.studentregisteryapp.repo.impl;
 
-public class StudentRepositoryImpl {
+import com.deremac.studentregisteryapp.repo.StudentRepository;
+
+public abstract class StudentRepositoryImpl implements StudentRepository {
+
+    protected StudentRepositoryImpl() {
+
+    }
 }
